@@ -84,7 +84,7 @@ jobs:
         if: runner.os == 'Windows'
 
       - name: Install build and test dependencies
-        run: pip install meson-python meson ninja Cython numpy pylu pytest
+        run: pip install meson-python meson ninja Cython numpy pylu pytest spiritlevel
 
       - name: Install package
         run: pip install --no-build-isolation -e .

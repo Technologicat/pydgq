@@ -99,7 +99,7 @@ ignore = ["E115", "E201", "E202", "E221", "E231", "E302", "W293", "W391"]
 build = "cp311-* cp312-* cp313-* cp314-* cp315-*"
 skip = "*-win32 *-manylinux_i686 *-musllinux*"
 test-command = "pytest {project}/tests -v"
-test-requires = ["pytest", "numpy", "pylu"]
+test-requires = ["pytest", "numpy", "pylu", "spiritlevel"]
 
 [dependency-groups]
 dev = [
@@ -126,4 +126,8 @@ dev = [
     "build",
     # For validating .github/workflows/*.yml during local dev (not used at runtime).
     "pyyaml>=6.0.3",
+
+    # `tests/test_docs.py`: the docs' links and tables of contents resolve. CI installs it too, and so do the
+    # wheel tests (`test-requires`).
+    "spiritlevel>=0.2.0",
 ]
