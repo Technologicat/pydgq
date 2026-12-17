@@ -33,6 +33,8 @@ pdm run pytest tests/ -v
 
 79 tests covering all 9 integrators, PythonKernel and CythonKernel interfaces, all 4 built-in linear kernels (including gyroscopic/skew-symmetric systems), convergence ordering (RK and dG polynomial degree), Galerkin interpolation, utility functions, data file loading, and cimport verification.
 
+Plus `tests/test_docs.py`, which checks with `spiritlevel` that every tracked Markdown file's links and tables of contents resolve. So a push touching only Markdown can fail CI, and is worth watching.
+
 ## Architecture
 
 ### Package structure
