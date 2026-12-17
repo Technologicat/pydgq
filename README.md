@@ -7,7 +7,6 @@
 
 ![version on PyPI](https://img.shields.io/pypi/v/pydgq)
 ![PyPI package format](https://img.shields.io/pypi/format/pydgq)
-![dependency status](https://img.shields.io/librariesio/github/Technologicat/pydgq)
 
 ![license](https://img.shields.io/pypi/l/pydgq)
 ![open issues](https://img.shields.io/github/issues/Technologicat/pydgq)
